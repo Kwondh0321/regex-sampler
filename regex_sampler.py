@@ -1,4 +1,4 @@
-"""Run a regular expression across text and report representative matches."""
+"""정규식을 텍스트에 적용하고 대표 일치 결과와 위치를 보고. / Run a regular expression across text and report representative matches."""
 
 import argparse
 import json
