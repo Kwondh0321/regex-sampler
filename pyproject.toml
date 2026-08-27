@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "regex-sampler"
 version = "0.1.0"
-description = "Run a regular expression across text and report representative matches"
+description = "정규식을 텍스트에 적용하고 대표 일치 결과와 위치를 보고"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
@@ -25,3 +25,7 @@ regex-sampler = "regex_sampler:main"
 
 [tool.setuptools]
 py-modules = ["regex_sampler"]
+
+[project.urls]
+Source = "https://github.com/Kwondh0321/regex-sampler"
+Issues = "https://github.com/Kwondh0321/regex-sampler/issues"
