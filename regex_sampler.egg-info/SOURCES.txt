@@ -1,0 +1,10 @@
+LICENSE
+README.md
+pyproject.toml
+regex_sampler.py
+regex_sampler.egg-info/PKG-INFO
+regex_sampler.egg-info/SOURCES.txt
+regex_sampler.egg-info/dependency_links.txt
+regex_sampler.egg-info/entry_points.txt
+regex_sampler.egg-info/top_level.txt
+tests/test_regex_sampler.py
