@@ -1,22 +1,24 @@
 # regex-sampler
 
-Run a regular expression across text and report representative matches.
+[English](README.en.md)
 
-A small, dependency-free Python command-line tool that does one job well:
-**sample regex matches**.
+정규식을 텍스트에 적용하고 대표 일치 결과와 위치를 보고.
 
-## Highlights
+한 가지 일을 명확하게 수행하는 가벼운 Python 명령줄 도구입니다:
+**정규식 일치 결과 표본 추출**.
 
-- Focused CLI with predictable text output
-- Python standard library only at runtime
-- Importable core functions for reuse in scripts
-- Unit tests and GitHub Actions CI
+## 주요 특징
 
-## Requirements
+- 예측 가능한 텍스트 출력을 제공하는 단일 목적 CLI
+- 실행 시 Python 표준 라이브러리만 사용
+- 다른 스크립트에서 재사용할 수 있는 핵심 함수
+- 단위 테스트와 GitHub Actions CI 포함
 
-Python 3.11 or newer.
+## 요구 사항
 
-## Install
+Python 3.11 이상이 필요합니다.
+
+## 설치
 
 ~~~bash
 git clone https://github.com/Kwondh0321/regex-sampler.git
@@ -24,29 +26,29 @@ cd regex-sampler
 python -m pip install .
 ~~~
 
-For an isolated command-line installation, pipx install . also works.
+격리된 명령줄 환경에서는 pipx install .도 사용할 수 있습니다.
 
-## Quick start
+## 빠른 시작
 
 ~~~bash
 regex-sampler '\\b[A-Z]{2,}\\b' sample.txt --limit 5
 ~~~
 
-Run regex-sampler --help for every option.
+모든 옵션은 regex-sampler --help에서 확인할 수 있습니다.
 
-## Development
+## 개발
 
 ~~~bash
 python -m unittest discover -s tests -v
 python regex_sampler.py --help
 ~~~
 
-## Scope
+## 범위
 
-This repository intentionally stays small. It favors transparent behavior,
-standard formats, and composability with shell pipelines over a large
-dependency tree or an interactive interface.
+이 저장소는 의도적으로 작게 유지합니다. 큰 의존성 트리나 대화형
+인터페이스보다 투명한 동작, 표준 형식, 셸 파이프라인과의 조합을
+우선합니다.
 
-## License
+## 라이선스
 
 MIT
